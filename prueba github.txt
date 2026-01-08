@@ -5,11 +5,15 @@ Comprender los elementos básicos que conforman un diagrama de flujo y aprender 
 ¿Por qué es importante esta tarea?
 Los diagramas de flujo son una herramienta fundamental en programación porque permiten visualizar la lógica de un algoritmo antes de escribir código. Esta tarea les ayudará a:
 
-Desarrollar pensamiento lógico.
+
+
+
+
+Desarrollar pensamiento lógico interno.
 Entender cómo se estructura un proceso.
 Prepararse para diseñar algoritmos más complejos.
 Instrucciones Detalladas
-1. Investigación Teórica
+1. Investigación Teórica rapida.
 Busca información sobre todas las figuras utilizadas en diagramas de flujo.
 Asegúrate de incluir las siguientes figuras básicas:
 Óvalo (Inicio / Fin)
@@ -32,6 +36,7 @@ Puedes hacerlo:
 A mano (escaneado o foto clara).
 Con herramientas digitales como Lucidchart, Visio, Canva, Draw.io.
 Cada ejemplo debe mostrar cómo se usa la figura en un contexto real.
+
 4. Diagrama de Flujo Completo
 Diseña un diagrama que represente un proceso sencillo, por ejemplo:
 “Hacer una taza de café”.
@@ -44,6 +49,7 @@ Documento en PDF o Word que contenga:
 Descripciones claras de cada figura.
 Ejemplos visuales con explicación.
 Diagrama de flujo final bien presentado.
+
 Criterios de Evaluación
 Completitud: Todas las figuras y sus descripciones están incluidas.
 Claridad: Explicaciones fáciles de entender.
